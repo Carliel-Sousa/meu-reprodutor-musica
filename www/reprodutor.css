@@ -1,0 +1,110 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #121212;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container {
+    background-color: #1e1e1e;
+    border-radius: 20px;
+    padding: 30px;
+    width: 90%;          /* O player vai ocupar 90% da largura da tela em celulares */
+    max-width: 350px;    /* Em telas grandes (PC), ele trava no tamanho máximo de 350px */
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.5);
+    text-align: center;
+    position: relative;
+}
+
+.menu-hamburguer {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+}
+
+#adiciona {
+    background: none;
+    border: none;
+    color: #1db954; /* Verde estilo Spotify */
+    font-size: 24px;
+    cursor: pointer;
+}
+
+.capa-container img {
+    width: 100%;         /* Ocupa o espaço disponível do container */
+    max-width: 250px;    /* Não passa de 250px para não distorcer */
+    height: auto;        /* Mantém a proporção quadrada */
+    border-radius: 15px;
+    object-fit: cover;
+    margin-bottom: 20px;
+    box-shadow: 0 8px 16px rgba(0,0,0,0.4);
+}
+
+.info-musica h2 {
+    font-size: 20px;
+    margin-bottom: 5px;
+}
+
+.info-musica h3 {
+    font-size: 14px;
+    color: #b3b3b3;
+    margin-bottom: 20px;
+}
+
+/* Barra de Progresso */
+.progresso-container {
+    background: #4f4f4f;
+    border-radius: 5px;
+    cursor: pointer;
+    margin: 20px 0;
+    height: 6px;
+    width: 100%;
+}
+
+.barra-progresso {
+    background-color: #1db954;
+    border-radius: 5px;
+    height: 100%;
+    width: 0%; /* Vai mudar com o JS */
+    transition: width 0.1s linear;
+}
+
+/* Botões */
+.controles {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.btn {
+    background: none;
+    border: none;
+    color: #b3b3b3;
+    font-size: 24px;
+    cursor: pointer;
+    transition: color 0.2s;
+}
+
+.btn:hover {
+    color: #fff;
+}
+
+.btn-principal {
+    font-size: 40px;
+    color: #1db954;
+}
+
+.btn-principal:hover {
+    color: #1ed760;
+    transform: scale(1.05);
+}

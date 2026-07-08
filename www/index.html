@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <link rel="stylesheet" href="reprodutor.css">
+    <link rel="manifest" href="manifest.json">
+</head>
+<body>
+    <div class="container">
+        <div class="menu-hamburguer">
+            <button id="adiciona">+</button>
+            <input type="file" id="input-arquivo" accept="audio/*" style="display: none;">
+        </div>
+
+        <div class="capa-container">
+            <img id="capa" src="https://via.placeholder.com/250" alt="Capa do Álbum">
+        </div>
+
+        <div class="info-musica">
+            <h2 id="titulo-musica">Nome da Música</h2>
+            <h3 id="nome-artista">Artista</h3>
+        </div>
+
+        <audio id="audio" src="sua-musica.mp3"></audio>
+
+        <div class="progresso-container" id="progresso-container">
+            <div class="barra-progresso" id="barra-progresso"></div>
+        </div>
+
+        <div class="controles">
+            <button id="anterior" class="btn">⏮</button>
+            <button id="play" class="btn btn-principal">▶</button>
+            <button id="proximo" class="btn">⏭</button>
+        </div>
+    </div>
+
+</body>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jsmediatags/3.9.5/jsmediatags.min.js"></script>
+
+<script src="reprodutor.js"></script>
+
+</html>
